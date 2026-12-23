@@ -2,3 +2,11 @@ node_modules
 # Keep environment variables out of version control
 .vercel
 config.bat
+
+# secrets (never commit)
+.env
+.env.*
+!.env.example
+access.md
+ACCESS.md
+serviceAccount*.json
